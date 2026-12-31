@@ -1,20 +1,20 @@
 #  Denné počasie pre mestá
 
-_Posledná aktualizácia: 2026-12-31 01:26:32_
+_Posledná aktualizácia: 2026-12-31 08:12:19_
 
 ##  Bratislava
 
-- Teplota: **4.0°C**
-- Vietor: **15.0 km/h**
+- Teplota: **6.0°C**
+- Vietor: **2.3 km/h**
 - Stav: **☁️ Oblačno**
 
 ---
 
 ##  Hriňová
 
-- Teplota: **2.7°C**
-- Vietor: **7.6 km/h**
-- Stav: **🌫️ Hmla**
+- Teplota: **3.7°C**
+- Vietor: **10.8 km/h**
+- Stav: **🌦️ Mrholenie**
 
 ---
 
